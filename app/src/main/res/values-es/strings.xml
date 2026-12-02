@@ -1,0 +1,154 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kuenta</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_activity">Actividad</string>
+    <string name="nav_send">Enviar</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Quick Actions -->
+    <string name="action_send">Enviar</string>
+    <string name="action_request">Solicitar</string>
+    <string name="action_top_up">Recargar</string>
+
+    <!-- Send Money Step Titles -->
+    <string name="send_step_select_contact">Seleccionar destinatario</string>
+    <string name="send_step_enter_amount">Ingresar monto</string>
+    <string name="send_step_confirm">Confirmar transferencia</string>
+    <string name="send_step_success">Transferencia completada</string>
+
+    <!-- Balance Labels -->
+    <string name="label_total_balance">Saldo Total</string>
+    <string name="label_available_balance">Disponible para gastar</string>
+    <string name="label_recent_activity">Actividad reciente</string>
+    <string name="label_monthly_spending">Gasto mensual</string>
+    <string name="label_see_all">Ver todo</string>
+    <string name="label_hide_balance">Ocultar saldo</string>
+    <string name="label_show_balance">Mostrar saldo</string>
+
+    <!-- Cards & Promos -->
+    <string name="card_title_kuenta">Tu tarjeta Kuenta</string>
+    <string name="card_subtitle_kuenta">Gestiona tarjetas físicas y virtuales</string>
+    <string name="card_title_safe_money">Pequeños momentos. Dinero seguro.</string>
+    <string name="card_subtitle_safe_money">Configura ahorros automáticos y redondeos</string>
+
+    <!-- Transaction Details Labels -->
+    <string name="label_status">Estado</string>
+    <string name="label_date">Fecha</string>
+    <string name="label_category">Categoría</string>
+    <string name="label_reference_id">ID de referencia</string>
+    <string name="label_note">Nota</string>
+    <string name="label_amount">Monto</string>
+    <string name="label_recipient_sender">Destinatario/Remitente</string>
+
+    <!-- Transaction Statuses -->
+    <string name="status_completed">Completado</string>
+    <string name="status_pending">Pendiente</string>
+    <string name="status_failed">Fallido</string>
+
+    <!-- Categories -->
+    <string name="category_transfers">Transferencias</string>
+    <string name="category_shopping">Compras</string>
+    <string name="category_food">Comida</string>
+    <string name="category_transport">Transporte</string>
+    <string name="category_subscriptions">Suscripciones</string>
+    <string name="category_utilities">Servicios</string>
+    <string name="category_income">Ingresos</string>
+    <string name="category_general">General</string>
+
+    <!-- Buttons -->
+    <string name="btn_continue">Continuar</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_done">Listo</string>
+    <string name="btn_back">Atrás</string>
+    <string name="btn_search">Buscar</string>
+    <string name="btn_filter">Filtrar</string>
+    <string name="btn_all">Todos</string>
+    <string name="btn_retry">Reintentar</string>
+    <string name="btn_share">Compartir</string>
+    <string name="btn_close">Cerrar</string>
+
+    <!-- Placeholders & Extra Labels -->
+    <string name="hint_search_contacts">Buscar contactos&#8230;</string>
+    <string name="hint_search_transactions">Buscar transacciones&#8230;</string>
+    <string name="hint_add_note">Agregar una nota (opcional)&#8230;</string>
+    <string name="label_recent_contacts">Contactos recientes</string>
+    <string name="label_all_contacts">Todos los contactos</string>
+    <string name="empty_transactions">No se encontraron transacciones</string>
+    <string name="empty_activity_title">Sin actividad aún</string>
+    <string name="empty_activity_subtitle">Tus transacciones aparecerán aquí cuando envíes o recibas dinero.</string>
+    <string name="error_title">Algo salió mal</string>
+    <string name="error_subtitle">No se pudieron cargar las transacciones. Comprueba tu conexión e intenta de nuevo.</string>
+
+    <!-- Offline Banner -->
+    <string name="offline_banner_title">Modo sin conexión / Práctica</string>
+    <string name="offline_banner_subtitle">Las transacciones son simuladas y se guardan localmente en tu dispositivo.</string>
+
+    <!-- Profile & Settings -->
+    <string name="label_security_privacy">Seguridad y privacidad</string>
+    <string name="label_settings">Ajustes</string>
+    <string name="label_account_details">Detalles de la cuenta</string>
+    <string name="label_help_support">Ayuda y soporte</string>
+    <string name="label_log_out">Cerrar sesión</string>
+    <string name="label_dark_mode">Modo oscuro</string>
+    <string name="label_language">Idioma</string>
+    <string name="label_account_type">Tipo de cuenta</string>
+    <string name="account_type_standard">Estándar personal</string>
+
+    <!-- Dialog Titles & Descriptions -->
+    <string name="dialog_title_request_money">Solicitar dinero</string>
+    <string name="dialog_desc_request_money">Ingresa los detalles del destinatario o seleccionalo de tus contactos.</string>
+    <string name="dialog_title_top_up">Recargar saldo</string>
+    <string name="dialog_desc_top_up">Elige un método de pago o transferencia bancaria para recargar tu billetera Kuenta.</string>
+    <string name="dialog_title_card_details">Detalles de la tarjeta Kuenta</string>
+    <string name="dialog_desc_card_details">Número de tarjeta: •••• •••• •••• 4829\nVence: 08/28\nCVV: •••</string>
+    <string name="dialog_title_security_info">Información de seguridad</string>
+    <string name="dialog_desc_security_info">Tus transacciones están encriptadas con protección biométrica y seguridad SSL de 256 bits.</string>
+    <string name="dialog_title_language">Seleccionar idioma</string>
+
+    <!-- Currencies -->
+    <string name="currency_eur">EUR (€)</string>
+    <string name="currency_usd">USD ($)</string>
+    <string name="currency_gbp">GBP (£)</string>
+
+    <!-- Content Descriptions -->
+    <string name="content_desc_toggle_visibility">Alternar visibilidad del saldo</string>
+    <string name="content_desc_backspace">Retroceso</string>
+    <string name="content_desc_avatar">Avatar de usuario</string>
+    <string name="content_desc_status">Ícono de estado</string>
+    <string name="content_desc_card_icon">Ícono de tarjeta</string>
+    <string name="content_desc_category_icon">Ícono de categoría</string>
+    <string name="content_desc_clear_search">Limpiar búsqueda</string>
+    <string name="content_desc_quick_action">Acción de %1$s</string>
+
+    <!-- Send Money & Detail Additions -->
+    <string name="step_indicator">PASO %1$d DE %2$d</string>
+    <string name="label_transfer_fee">Tarifa de transferencia</string>
+    <string name="label_total">Total</string>
+    <string name="label_demo_result">Resultado de prueba</string>
+    <string name="demo_result_success">Éxito</string>
+    <string name="demo_result_failed">Fallido</string>
+    <string name="label_biometric_title">Autenticación biométrica</string>
+    <string name="label_biometric_desc">Confirmar transferencia de %1$s a %2$s</string>
+    <string name="btn_confirm_biometric">Confirmar con biometría</string>
+    <string name="result_success_title">¡Transferencia exitosa!</string>
+    <string name="result_failed_title">Transferencia fallida</string>
+    <string name="btn_back_home">Volver al inicio</string>
+    <string name="btn_view_activity">Ver actividad</string>
+    <string name="label_fee_free">Gratis</string>
+    <string name="title_transaction_detail">Detalles de la transacción</string>
+    <string name="label_payment_method">Método de pago</string>
+    <string name="payment_method_kuenta_balance">Saldo Kuenta</string>
+    <string name="label_transfer_timeline">Línea de tiempo de transferencia</string>
+    <string name="timeline_created">Creada</string>
+    <string name="timeline_processing">En proceso</string>
+    <string name="timeline_completed">Completada</string>
+    <string name="btn_edit_note">Editar nota</string>
+    <string name="btn_add_note">Agregar nota</string>
+    <string name="btn_report_problem">Reportar un problema</string>
+    <string name="content_desc_favorite">Favorito</string>
+    <string name="hint_enter_note">Agregar una nota para el destinatario&#8230;</string>
+</resources>

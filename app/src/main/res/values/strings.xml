@@ -1,0 +1,154 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Kuenta</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Quick Actions -->
+    <string name="action_send">Send</string>
+    <string name="action_request">Request</string>
+    <string name="action_top_up">Top up</string>
+
+    <!-- Send Money Step Titles -->
+    <string name="send_step_select_contact">Select recipient</string>
+    <string name="send_step_enter_amount">Enter amount</string>
+    <string name="send_step_confirm">Confirm transfer</string>
+    <string name="send_step_success">Transfer completed</string>
+
+    <!-- Balance Labels -->
+    <string name="label_total_balance">Total Balance</string>
+    <string name="label_available_balance">Available to spend</string>
+    <string name="label_recent_activity">Recent Activity</string>
+    <string name="label_monthly_spending">Monthly Spending</string>
+    <string name="label_see_all">See all</string>
+    <string name="label_hide_balance">Hide balance</string>
+    <string name="label_show_balance">Show balance</string>
+
+    <!-- Cards & Promos -->
+    <string name="card_title_kuenta">Your Kuenta card</string>
+    <string name="card_subtitle_kuenta">Manage physical &amp; virtual cards</string>
+    <string name="card_title_safe_money">Small moments. Safe money.</string>
+    <string name="card_subtitle_safe_money">Set up automatic savings and round-ups</string>
+
+    <!-- Transaction Details Labels -->
+    <string name="label_status">Status</string>
+    <string name="label_date">Date</string>
+    <string name="label_category">Category</string>
+    <string name="label_reference_id">Reference ID</string>
+    <string name="label_note">Note</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_recipient_sender">Recipient/Sender</string>
+
+    <!-- Transaction Statuses -->
+    <string name="status_completed">Completed</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_failed">Failed</string>
+
+    <!-- Categories -->
+    <string name="category_transfers">Transfers</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_food">Food</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_subscriptions">Subscriptions</string>
+    <string name="category_utilities">Utilities</string>
+    <string name="category_income">Income</string>
+    <string name="category_general">General</string>
+
+    <!-- Buttons -->
+    <string name="btn_continue">Continue</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_filter">Filter</string>
+    <string name="btn_all">All</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Placeholders & Extra Labels -->
+    <string name="hint_search_contacts">Search contacts&#8230;</string>
+    <string name="hint_search_transactions">Search transactions&#8230;</string>
+    <string name="hint_add_note">Add a note (optional)&#8230;</string>
+    <string name="label_recent_contacts">Recent contacts</string>
+    <string name="label_all_contacts">All contacts</string>
+    <string name="empty_transactions">No transactions found</string>
+    <string name="empty_activity_title">No activity yet</string>
+    <string name="empty_activity_subtitle">Your transactions will appear here when you send or receive money.</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="error_subtitle">Unable to load transactions. Please check your connection and try again.</string>
+
+    <!-- Offline Banner -->
+    <string name="offline_banner_title">Offline / Practice Mode</string>
+    <string name="offline_banner_subtitle">Transactions are simulated and stored locally on your device.</string>
+
+    <!-- Profile & Settings -->
+    <string name="label_security_privacy">Security &amp; Privacy</string>
+    <string name="label_settings">Settings</string>
+    <string name="label_account_details">Account details</string>
+    <string name="label_help_support">Help &amp; Support</string>
+    <string name="label_log_out">Log out</string>
+    <string name="label_dark_mode">Dark Mode</string>
+    <string name="label_language">Language</string>
+    <string name="label_account_type">Account type</string>
+    <string name="account_type_standard">Personal Standard</string>
+
+    <!-- Dialog Titles & Descriptions -->
+    <string name="dialog_title_request_money">Request Money</string>
+    <string name="dialog_desc_request_money">Enter recipient details or select from contacts to request funds.</string>
+    <string name="dialog_title_top_up">Top Up Balance</string>
+    <string name="dialog_desc_top_up">Choose a payment method or bank transfer to top up your Kuenta wallet.</string>
+    <string name="dialog_title_card_details">Kuenta Card Details</string>
+    <string name="dialog_desc_card_details">Card Number: •••• •••• •••• 4829\nExpires: 08/28\nCVV: •••</string>
+    <string name="dialog_title_security_info">Security Information</string>
+    <string name="dialog_desc_security_info">Your transactions are encrypted with biometric protection and 256-bit SSL safety.</string>
+    <string name="dialog_title_language">Select Language</string>
+
+    <!-- Currencies -->
+    <string name="currency_eur">EUR (€)</string>
+    <string name="currency_usd">USD ($)</string>
+    <string name="currency_gbp">GBP (£)</string>
+
+    <!-- Content Descriptions -->
+    <string name="content_desc_toggle_visibility">Toggle balance visibility</string>
+    <string name="content_desc_backspace">Backspace</string>
+    <string name="content_desc_avatar">User avatar</string>
+    <string name="content_desc_status">Status icon</string>
+    <string name="content_desc_card_icon">Card icon</string>
+    <string name="content_desc_category_icon">Category icon</string>
+    <string name="content_desc_clear_search">Clear search</string>
+    <string name="content_desc_quick_action">%1$s action</string>
+
+    <!-- Send Money & Detail Additions -->
+    <string name="step_indicator">STEP %1$d OF %2$d</string>
+    <string name="label_transfer_fee">Transfer fee</string>
+    <string name="label_total">Total</string>
+    <string name="label_demo_result">Demo result</string>
+    <string name="demo_result_success">Success</string>
+    <string name="demo_result_failed">Failed</string>
+    <string name="label_biometric_title">Biometric Authentication</string>
+    <string name="label_biometric_desc">Confirm transfer of %1$s to %2$s</string>
+    <string name="btn_confirm_biometric">Confirm with Biometrics</string>
+    <string name="result_success_title">Transfer Successful!</string>
+    <string name="result_failed_title">Transfer Failed</string>
+    <string name="btn_back_home">Back to Home</string>
+    <string name="btn_view_activity">View Activity</string>
+    <string name="label_fee_free">Free</string>
+    <string name="title_transaction_detail">Transaction Details</string>
+    <string name="label_payment_method">Payment Method</string>
+    <string name="payment_method_kuenta_balance">Kuenta Balance</string>
+    <string name="label_transfer_timeline">Transfer Timeline</string>
+    <string name="timeline_created">Created</string>
+    <string name="timeline_processing">Processing</string>
+    <string name="timeline_completed">Completed</string>
+    <string name="btn_edit_note">Edit note</string>
+    <string name="btn_add_note">Add note</string>
+    <string name="btn_report_problem">Report a problem</string>
+    <string name="content_desc_favorite">Favorite</string>
+    <string name="hint_enter_note">Add a note for recipient&#8230;</string>
+</resources>
